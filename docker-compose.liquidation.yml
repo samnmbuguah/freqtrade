@@ -46,6 +46,8 @@ services:
       - monitoringerp_default
 
   freqtrade_liq_flip:
+    # Retired after 2026-12-07 4-fold WF audit: 0/4 OOS folds profitable (-$35.33 USDT WF OOS, -23.01% Oct-Dec baseline).
+    profiles: ["retired"]
     image: freqtradeorg/freqtrade:develop
     restart: unless-stopped
     container_name: freqtrade_liq_flip
